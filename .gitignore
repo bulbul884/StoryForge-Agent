@@ -1,0 +1,32 @@
+
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+
+.streamlit/secrets.toml
+
+.adk/
+*.db
+*.sqlite
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+app_backup.py
+__pycache__/
+*.pyc
+YouTube Content Creation Agent/**/.venv/
+all-utils/
+src/
+test_env.py
+YouTube Content Creation Agent/**/.env
+YouTube Content Creation Agent/**/__pycache__/

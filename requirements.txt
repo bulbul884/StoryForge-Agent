@@ -1,0 +1,6 @@
+
+streamlit
+python-dotenv
+google-genai
+tavily-python
+mcp[cli]<2
